@@ -1,0 +1,39 @@
+# Gabriel Reis
+
+> Gabriel Reis is a freelance full stack developer from Belo Horizonte, Brazil, who specializes in Flutter and has been coding since age 12. He builds Android and iOS apps, websites, online stores and web systems with Flutter, Angular, React/Next.js, React Native, Vue, Node.js and PHP.
+
+Portfolio in Portuguese (https://gabriieelreeis.github.io/), English (https://gabriieelreeis.github.io/en/) and Spanish (https://gabriieelreeis.github.io/es/).
+
+## Projects
+
+- [Diário de Obra](https://gabriieelreeis.github.io/en/trabalhos/diario-de-obra): A phone app that replaces the paper Daily Construction Report (RDO). The crew records what happened that day on site, collects signatures on the screen and generates the report as a PDF.
+- [Beneficiamento](https://gabriieelreeis.github.io/en/trabalhos/beneficiamento): An app to record agro-industrial processing: turning raw material into finished product, such as sorting and packing fresh produce or deboning meat.
+- [MEI Fácil](https://gabriieelreeis.github.io/en/trabalhos/mei-facil): An app that simplifies life for individual micro-entrepreneurs (MEI): it issues the service invoice (NFS-e), shows whether the MEI is in good standing and helps pay the monthly tax slip (DAS).
+- [TV Streaming](https://gabriieelreeis.github.io/en/trabalhos/streaming-tv): A movie and series streaming platform built from scratch, with a Flutter front end for Android TV, web and phone and a REST API in PHP.
+- [YT Essentials](https://gabriieelreeis.github.io/en/trabalhos/yt-essentials): A Chrome extension that saves what you have already watched, sets the resolution, turns on captions, reduces the delay of live streams and skips videos you have already seen.
+- [Loan Simulator](https://gabriieelreeis.github.io/en/trabalhos/simulador-de-emprestimo): A Flutter app that simulates a personal loan and shows each institution's options side by side.
+- [Hora do Lixo](https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo): My first real Flutter project: an app that tells residents when the garbage truck is arriving, on each neighborhood's collection days.
+- [App Beba!](https://gabriieelreeis.github.io/en/trabalhos/app-beba): An app to manage sales inside events: the audience pays through the app and each vendor controls their own stock.
+- [Star Wars App](https://gabriieelreeis.github.io/en/trabalhos/star-wars): A Flutter app that consumes the public Star Wars API and lists characters and films, with favorites saved on the device and a profile with a customizable avatar.
+
+## Questions
+
+### What kind of apps do you build?
+
+Android and iOS apps in Flutter, from a single code base. The portfolio includes field apps that work offline and sync with an ERP, an invoicing app for micro-entrepreneurs, a streaming platform for TV and phones and an app with live GPS tracking.
+
+### Do you also build websites and online stores?
+
+Yes. I build company websites and landing pages with Angular and React/Next.js, online stores with catalog, cart, payment and shipping, and web systems with admin panels and APIs that connect to what the company already uses.
+
+### Can the app work without internet?
+
+It can. In the Diário de Obra and Beneficiamento apps, the data stays on the device and is sent to the ERP on its own when the connection comes back. That is the right path for teams working in the field or with poor signal.
+
+### What is it like to work with you?
+
+First I understand your goal and suggest the simplest path. We agree on scope and deadline, I show test versions while building and, at the end, I publish on Google Play, the App Store or the web, hand over the access and stay close after delivery.
+
+### How do I ask for a quote?
+
+Tell me your idea on WhatsApp or by email, using the buttons in the contact section. I reply with a simple path, a clear scope and a deadline.
