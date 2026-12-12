@@ -15,6 +15,9 @@ Portfolio in Portuguese (https://gabriieelreeis.github.io/), English (https://ga
 - [Hora do Lixo](https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo): My first real Flutter project: an app that tells residents when the garbage truck is arriving, on each neighborhood's collection days.
 - [App Beba!](https://gabriieelreeis.github.io/en/trabalhos/app-beba): An app to manage sales inside events: the audience pays through the app and each vendor controls their own stock.
 - [Star Wars App](https://gabriieelreeis.github.io/en/trabalhos/star-wars): A Flutter app that consumes the public Star Wars API and lists characters and films, with favorites saved on the device and a profile with a customizable avatar.
+- [Estiva](https://gabriieelreeis.github.io/en/trabalhos/estiva): I created the brand identity proposal for a future residential condominium: logo, colors, typeface, branded pieces and an app concept for residents.
+- [WOW Agência Criativa](https://gabriieelreeis.github.io/en/trabalhos/wow-agencia): I designed and built the new website of WOW Agência Criativa, with a takeoff theme, for desktop and phone.
+- [Empório da Pizza](https://gabriieelreeis.github.io/en/trabalhos/emporio-da-pizza): I created the new social media identity for the pizza shop Empório da Pizza, at WOW Agência Criativa.
 
 ## Questions
 
