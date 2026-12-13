@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+3:"/previa-portfolio-teatral/_next/static/chunks/44yrtx2vtmefs.js"
+4:I[55667,["$3"],"default"]
+5:I[39756,["$3"],"default"]
+6:I[37457,["$3"],"default"]
+7:I[25686,["$3"],"default"]
+8:I[76567,["$3"],"default"]
+9:I[32612,["$3"],"default"]
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:"$Sreact.suspense"
+16:I[68027,["$3"],"default",1]
+:HL["/previa-portfolio-teatral/_next/static/chunks/0d20zqqe3x2lx.css","style"]
+:HL["/previa-portfolio-teatral/_next/static/chunks/0wm14o18mrb_l.css","style"]
+2:T5a3,(function(){try{
+var d=document,r=d.documentElement,s=sessionStorage,t=performance.now();
+if(location.pathname!=="/previa-portfolio-teatral/"||location.hash||(s.getItem('portfolio-teatral:curtain')&&!/[?&]cortina=1\b/.test(location.search)))return;
+s.setItem('portfolio-teatral:curtain','seen');r.dataset.curtain='closed';
+var l=d.createElement('link');l.rel='preload';l.as='image';l.fetchPriority='high';
+l.href=matchMedia('(max-aspect-ratio:1/1)').matches?"/previa-portfolio-teatral/_next/static/media/closed-portrait.2d-xb8oqlgdfe.webp":"/previa-portfolio-teatral/_next/static/media/closed-landscape.2z40q-avvlnvm.webp";d.head.appendChild(l);
+var hurry=['pointerdown','wheel','touchmove','keydown','scroll'];
+function open(){if(r.dataset.curtain!=='closed')return;
+hurry.forEach(function(n){removeEventListener(n,ask,true)});
+r.dataset.curtain='opening';d.dispatchEvent(new Event('curtain:opening'));
+setTimeout(function(){r.dataset.curtain='done';d.dispatchEvent(new Event('curtain:done'))},1850)}
+function ask(e){if(e.type==='keydown'){if(['Escape','Enter',' ','ArrowDown','PageDown','End'].indexOf(e.key)<0)return;
+if(e.key===' ')e.preventDefault()}open()}
+hurry.forEach(function(n){addEventListener(n,ask,{capture:true,passive:false})});
+d.addEventListener('curtain:ready',function(){setTimeout(open,Math.max(0,1200-(performance.now()-t)))});
+requestAnimationFrame(function(){t=performance.now();setTimeout(open,3500)});
+}catch(e){}})()b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],"$Ld"],null,"$Le"]}],"p":false,"v":null}}]]
+a:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/previa-portfolio-teatral/_next/static/chunks/0d20zqqe3x2lx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/previa-portfolio-teatral/_next/static/chunks/0wm14o18mrb_l.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/previa-portfolio-teatral/_next/static/chunks/44yrtx2vtmefs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","className":"h5mk3q_variable dqaDrq_variable VW6q9a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/previa-portfolio-teatral/_next/static/chunks/0d20zqqe3x2lx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],"$L17"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"6qVBzdI2rVwJr_kmTRLOF"}
+18:I[97367,["$3"],"OutletBoundary"]
+b:C
+d:["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]
+e:["$","$L18",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+17:["$","link","1",{"rel":"stylesheet","href":"/previa-portfolio-teatral/_next/static/chunks/0wm14o18mrb_l.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#120d14"}]]
+1a:I[27201,["$3"],"IconMark"]
+15:[["$","title","0",{"children":"Suzane M. | Atriz, diretora e técnica de teatro"}],["$","meta","1",{"name":"description","content":"Portfólio de Suzane M., atriz, diretora e técnica de teatro. Trabalhos, trajetória e contato para novos projetos."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/previa-portfolio-teatral/icon.svg?icon.07a8u90hdk-om.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","4",{}]]
+19:null

@@ -1,0 +1,55 @@
+1:"$Sreact.fragment"
+3:"/previa-portfolio-teatral/_next/static/chunks/44yrtx2vtmefs.js"
+4:I[55667,["$3"],"default"]
+5:I[39756,["$3"],"default"]
+6:I[37457,["$3"],"default"]
+7:I[25686,["$3"],"default"]
+8:I[76567,["$3"],"default"]
+9:I[32612,["$3"],"default"]
+d:"/previa-portfolio-teatral/_next/static/chunks/0m8h0r60pnf3o.js"
+e:"/previa-portfolio-teatral/_next/static/chunks/3c5dk7dc1984b.js"
+f:I[56568,["$3","$d","$e"],"default"]
+10:I[28534,["$3","$d","$e"],"default"]
+11:I[96380,["$3","$d","$e"],"default"]
+12:I[43347,["$3","$d","$e"],"default"]
+13:I[14735,["$3","$d","$e"],"default"]
+14:I[19167,["$3","$d","$e"],"default"]
+15:I[97367,["$3"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$3"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$3"],"$1b"]
+:HL["/previa-portfolio-teatral/_next/static/chunks/0d20zqqe3x2lx.css","style"]
+:HL["/previa-portfolio-teatral/_next/static/chunks/0wm14o18mrb_l.css","style"]
+2:T5a3,(function(){try{
+var d=document,r=d.documentElement,s=sessionStorage,t=performance.now();
+if(location.pathname!=="/previa-portfolio-teatral/"||location.hash||(s.getItem('portfolio-teatral:curtain')&&!/[?&]cortina=1\b/.test(location.search)))return;
+s.setItem('portfolio-teatral:curtain','seen');r.dataset.curtain='closed';
+var l=d.createElement('link');l.rel='preload';l.as='image';l.fetchPriority='high';
+l.href=matchMedia('(max-aspect-ratio:1/1)').matches?"/previa-portfolio-teatral/_next/static/media/closed-portrait.2d-xb8oqlgdfe.webp":"/previa-portfolio-teatral/_next/static/media/closed-landscape.2z40q-avvlnvm.webp";d.head.appendChild(l);
+var hurry=['pointerdown','wheel','touchmove','keydown','scroll'];
+function open(){if(r.dataset.curtain!=='closed')return;
+hurry.forEach(function(n){removeEventListener(n,ask,true)});
+r.dataset.curtain='opening';d.dispatchEvent(new Event('curtain:opening'));
+setTimeout(function(){r.dataset.curtain='done';d.dispatchEvent(new Event('curtain:done'))},1850)}
+function ask(e){if(e.type==='keydown'){if(['Escape','Enter',' ','ArrowDown','PageDown','End'].indexOf(e.key)<0)return;
+if(e.key===' ')e.preventDefault()}open()}
+hurry.forEach(function(n){addEventListener(n,ask,{capture:true,passive:false})});
+d.addEventListener('curtain:ready',function(){setTimeout(open,Math.max(0,1200-(performance.now()-t)))});
+requestAnimationFrame(function(){t=performance.now();setTimeout(open,3500)});
+}catch(e){}})()b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Lf",null,{}],["$","main",null,{"children":[["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L14",null,{}]]}]],[["$","script","script-0",{"src":"/previa-portfolio-teatral/_next/static/chunks/0m8h0r60pnf3o.js","async":true}],["$","script","script-1",{"src":"/previa-portfolio-teatral/_next/static/chunks/3c5dk7dc1984b.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$b"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/previa-portfolio-teatral/_next/static/chunks/0d20zqqe3x2lx.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/previa-portfolio-teatral/_next/static/chunks/0wm14o18mrb_l.css","precedence":"next"}],["$","script","script-0",{"src":"/previa-portfolio-teatral/_next/static/chunks/44yrtx2vtmefs.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"h5mk3q_variable dqaDrq_variable VW6q9a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{}]]}]]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#120d14"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Suzane M. | Atriz, diretora e técnica de teatro"}],["$","meta","1",{"name":"description","content":"Portfólio de Suzane M., atriz, diretora e técnica de teatro. Trabalhos, trajetória e contato para novos projetos."}],"$L1d","$L1e","$L1f"]}]}],null]}],"$L20"]}],"p":"$@21","v":null,"s":"$b"}},"u":"$@22","b":"6qVBzdI2rVwJr_kmTRLOF"}
+23:I[27201,["$3"],"IconMark"]
+17:null
+1d:["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]
+1e:["$","link","3",{"rel":"icon","href":"/previa-portfolio-teatral/icon.svg?icon.07a8u90hdk-om.svg","sizes":"any","type":"image/svg+xml"}]
+1f:["$","$L23","4",{}]
+20:["$","meta",null,{"name":"next-size-adjust","content":""}]
+b:300
+22:true
+b:C
+a:"$undefined"
+21:"$undefined"
+18:"$undefined"
