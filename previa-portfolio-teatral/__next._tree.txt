@@ -1,8 +1,8 @@
-:HL["/previa-portfolio-teatral/_next/static/chunks/0d20zqqe3x2lx.css","style"]
+:HL["/previa-portfolio-teatral/_next/static/chunks/0c4cv3i1x_e8-.css","style"]
 :HL["/previa-portfolio-teatral/_next/static/chunks/0wm14o18mrb_l.css","style"]
 :HL["/previa-portfolio-teatral/_next/static/media/0ef0042026af37d3-s.p.1xt3x57tcdmbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/previa-portfolio-teatral/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/previa-portfolio-teatral/_next/static/media/6966fb49052e79a7-s.p.1wh0qzzwls4_i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/previa-portfolio-teatral/_next/static/media/b321c3467f72ab6d.p.2mx8o19a7jz1u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"6qVBzdI2rVwJr_kmTRLOF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HGyMvfm8T9pXbWRoWAs8l","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
