@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/clinicas-esteticas/_next/static/chunks/02iob3c58ad75.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[97367,["$3"],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$3"],"$e"]
+10:"MetadataBoundary"
+11:I[97367,["$3"],"$10"]
+12:I[27201,["$3"],"IconMark"]
+:HL["/clinicas-esteticas/_next/static/chunks/2m9rvd0d5f38x.css","style"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"P39J5G_page","children":[["$","h1",null,{"children":"Aviso de privacidade"}],[["$","section","O que a clínica recebe",{"children":[["$","h2",null,{"children":"O que a clínica recebe"}],["$","p",null,{"children":"O nome, o telefone, o melhor horário e a frase que você escolheu em \"O que te incomoda hoje?\". Nada além disso é pedido nesta página."}]]}],["$","section","Para que serve",{"children":[["$","h2",null,{"children":"Para que serve"}],["$","p",null,{"children":"Para a clínica falar com você e combinar a avaliação. Os dados não são vendidos nem usados para outro fim."}]]}],["$","section","Por quanto tempo",{"children":[["$","h2",null,{"children":"Por quanto tempo"}],["$","p",null,{"children":"Pelo tempo necessário para o atendimento. A clínica informa aqui o prazo antes de publicar a página."}]]}],["$","section","Medição de visitas",{"children":[["$","h2",null,{"children":"Medição de visitas"}],["$","p",null,{"children":"Se você aceitar, a página usa Google Analytics e Pixel da Meta para contar visitas e cliques. A frase que você escolheu não é enviada a eles. Sem o seu aceite, nada é carregado."}]]}],["$","section","Os seus direitos",{"children":[["$","h2",null,{"children":"Os seus direitos"}],["$","p",null,{"children":"Você pode pedir para ver, corrigir ou apagar os seus dados a qualquer momento, pelo WhatsApp da clínica."}]]}]],["$","a",null,{"className":"P39J5G_back","href":"/clinicas-esteticas/","children":"Voltar para a página da clínica"}]]}],[["$","link","0",{"rel":"stylesheet","href":"/clinicas-esteticas/_next/static/chunks/2m9rvd0d5f38x.css","precedence":"next"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$8"}}]]
+1:[["children",{"s":"privacidade","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#edf0f2"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Aviso de privacidade | Sua Clínica"}],["$","meta","1",{"name":"description","content":"O que a clínica recebe quando você pede uma avaliação, e para que serve."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/clinicas-esteticas/icon.svg?icon.1macinvtiqb8z.svg","sizes":"any","type":"image/svg+xml"}],["$","$L12","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$8"}},"u":"$@14","b":"5IJ_QpEerr8pnFhYI0UvT"}
+c:null
+14:true
+8:300
+8:C
+6:"$undefined"
+13:"$undefined"
+d:"$undefined"

@@ -1,0 +1,7 @@
+:HL["/clinicas-esteticas/_next/static/chunks/3iaj_-k2q7-jt.css","style"]
+:HL["/clinicas-esteticas/_next/static/media/4497b0bfa7c3cba4-s.p.03x-kc1owbo0-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/clinicas-esteticas/_next/static/media/b8dfa3d21eb22018-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/clinicas-esteticas/_next/static/chunks/2m9rvd0d5f38x.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacidade","h":64,"c":"$Q2"}]]
+0:{"b":"5IJ_QpEerr8pnFhYI0UvT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
