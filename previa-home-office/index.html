@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Planejador de home office em 3D</title>
+<meta name="description" content="Informe as medidas do cômodo, monte seu home office em 3D e veja o que cabe antes de comprar os móveis.">
+<meta name="theme-color" content="#b9c6b4">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/encode-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{ "imports": { "three": "./js/vendor/three.module.js", "gsap": "./js/vendor/gsap/index.js" } }</script>
+<link rel="modulepreload" href="js/vendor/three.core.js">
+<link rel="modulepreload" href="js/vendor/three.module.js">
+</head>
+<body data-panel="sizes">
+<svg class="icons" aria-hidden="true">
+  <symbol id="i-turn" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.3-5.4M17.8 2.8v4.3h-4.3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8.5 8.5h11v11h-11zM15.5 8.5v-4h-11v11h4"/></symbol>
+  <symbol id="i-remove" viewBox="0 0 24 24"><path d="M4.5 7h15M9 7V4.5h6V7M6.5 7l1 12.5h9l1-12.5M10.5 11v5M13.5 11v5"/></symbol>
+  <symbol id="i-move" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9.5 5.5L12 3l2.5 2.5M9.5 18.5L12 21l2.5-2.5M5.5 9.5L3 12l2.5 2.5M18.5 9.5L21 12l-2.5 2.5"/></symbol>
+  <symbol id="i-add" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 14.5l6-6 6 6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="fits" viewBox="0 0 24 24"><path d="M5 12.5l4.7 4.7L19 7.5"/></symbol>
+  <symbol id="tight" viewBox="0 0 24 24"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></symbol>
+  <symbol id="wrong" viewBox="0 0 24 24"><path d="M12 3.5L22 20.5H2zM12 10v4.5M12 17.5v.2"/></symbol>
+</svg>
+
+<header class="intro">
+  <h1>Monte seu home office e veja se cabe</h1>
+  <div class="pair options" role="group" aria-label="Arranjo">
+    <button type="button" data-option="a" aria-pressed="true">Opção A<span>R$ 4.670</span></button>
+    <button type="button" data-option="b" aria-pressed="false">Opção B<span>R$ 3.530</span></button>
+  </div>
+  <div class="pair views" role="group" aria-label="Vista">
+    <button type="button" data-view="plan" aria-pressed="false">Planta</button>
+    <button type="button" data-view="3d" aria-pressed="true">3D</button>
+  </div>
+</header>
+
+<main class="scene">
+  <canvas tabindex="0" role="application" aria-label="Cômodo em 3D. Escolha um móvel na lista e use as setas para mover, R para girar, D para duplicar e Delete para remover. Sem móvel escolhido, as setas giram a vista."></canvas>
+  <p class="nothree">Este aparelho não mostra o 3D: a imagem é só um exemplo. A lista, as medidas e os avisos funcionam.</p>
+</main>
+
+<div class="verdict" data-level="fits">
+  <svg aria-hidden="true"><use href="#fits"/></svg>
+  <p id="verdict" role="status">Tudo cabe. Escolha um móvel para mudar</p>
+  <button type="button" id="undo" hidden>Desfazer</button>
+</div>
+
+<section class="panel sizes" aria-label="Medidas do cômodo">
+  <label><span>Largura</span><output>3,60 m</output><input type="range" data-size="width" min="2" max="5" step="0.05" value="3.6"></label>
+  <label><span>Comprimento</span><output>3,00 m</output><input type="range" data-size="length" min="2" max="5" step="0.05" value="3"></label>
+</section>
+
+<section class="panel slide" aria-label="Posição na parede">
+  <label><span id="slide-name">Porta de 80 cm</span><output id="slide-value"></output><input type="range" id="slide" min="0.5" max="3.1" step="0.01" value="2.82"></label>
+  <button type="button" class="done" data-close>Pronto</button>
+</section>
+
+<section class="panel piece" aria-label="Móvel escolhido" data-arrows="false">
+  <p class="who"><b id="name"></b><span id="measure"></span></p>
+  <div class="swatches" role="group" aria-label="Acabamento"></div>
+  <div class="arrows" role="group" aria-label="Mover 5 cm">
+    <button type="button" data-way="-1,0" aria-label="Mover para a esquerda"><svg aria-hidden="true" class="left"><use href="#i-arrow"/></svg></button>
+    <button type="button" data-way="0,1" aria-label="Mover para o fundo"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button type="button" data-way="0,-1" aria-label="Mover para a frente"><svg aria-hidden="true" class="down"><use href="#i-arrow"/></svg></button>
+    <button type="button" data-way="1,0" aria-label="Mover para a direita"><svg aria-hidden="true" class="right"><use href="#i-arrow"/></svg></button>
+  </div>
+  <div class="tools">
+    <button type="button" id="move" aria-pressed="false"><svg aria-hidden="true"><use href="#i-move"/></svg><span>Mover</span></button>
+    <button type="button" id="turn"><svg aria-hidden="true"><use href="#i-turn"/></svg><span>Girar</span></button>
+    <button type="button" id="copy"><svg aria-hidden="true"><use href="#i-copy"/></svg><span>Duplicar</span></button>
+    <button type="button" id="remove"><svg aria-hidden="true"><use href="#i-remove"/></svg><span>Remover</span></button>
+  </div>
+</section>
+
+<section id="aside" aria-label="Móveis deste arranjo">
+  <ul class="list"></ul>
+</section>
+
+<footer class="total">
+  <button type="button" id="total" aria-haspopup="dialog"><span>Ver preços de exemplo <svg aria-hidden="true"><use href="#i-up"/></svg></span><strong id="sum">R$ 4.670</strong></button>
+  <p class="versus"></p>
+  <button type="button" id="add" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-add"/></svg>Adicionar móvel</button>
+</footer>
+
+<dialog id="catalog" aria-labelledby="catalog-title">
+  <div class="sheet">
+    <header><h2 id="catalog-title">Adicionar móvel</h2><button type="button" data-shut aria-label="Fechar"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+    <ul></ul>
+    <p class="note">Medidas e preços de exemplo.</p>
+  </div>
+</dialog>
+
+<dialog id="listing" aria-labelledby="listing-title">
+  <div class="sheet">
+    <header><h2 id="listing-title">Móveis e preços</h2><button type="button" data-shut aria-label="Fechar"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+    <p class="versus note"></p>
+  </div>
+</dialog>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
