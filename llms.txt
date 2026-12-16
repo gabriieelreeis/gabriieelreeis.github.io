@@ -6,10 +6,9 @@ Portfolio in Portuguese (https://gabriieelreeis.github.io/), English (https://ga
 
 ## Projects
 
+- [3D Home Office Planner](https://gabriieelreeis.github.io/en/trabalhos/planejador-home-office): A prototype of a tool for anyone setting up a home office who wants to know, before buying, whether the furniture will fit.
 - [Diário de Obra](https://gabriieelreeis.github.io/en/trabalhos/diario-de-obra): A phone app that replaces the paper Daily Construction Report (RDO). The crew records what happened that day on site, collects signatures on the screen and generates the report as a PDF.
 - [Beneficiamento](https://gabriieelreeis.github.io/en/trabalhos/beneficiamento): An app to record agro-industrial processing: turning raw material into finished product, such as sorting and packing fresh produce or deboning meat.
-- [MEI Fácil](https://gabriieelreeis.github.io/en/trabalhos/mei-facil): An app that simplifies life for individual micro-entrepreneurs (MEI): it issues the service invoice (NFS-e), shows whether the MEI is in good standing and helps pay the monthly tax slip (DAS).
-- [TV Streaming](https://gabriieelreeis.github.io/en/trabalhos/streaming-tv): A movie and series streaming platform built from scratch, with a Flutter front end for Android TV, web and phone and a REST API in PHP.
 - [YT Essentials](https://gabriieelreeis.github.io/en/trabalhos/yt-essentials): A Chrome extension that saves what you have already watched, sets the resolution, turns on captions, reduces the delay of live streams and skips videos you have already seen.
 - [Loan Simulator](https://gabriieelreeis.github.io/en/trabalhos/simulador-de-emprestimo): A Flutter app that simulates a personal loan and shows each institution's options side by side.
 - [Hora do Lixo](https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo): My first real Flutter project: an app that tells residents when the garbage truck is arriving, on each neighborhood's collection days.
@@ -23,7 +22,7 @@ Portfolio in Portuguese (https://gabriieelreeis.github.io/), English (https://ga
 
 ### What kind of apps do you build?
 
-Android and iOS apps in Flutter, from a single code base. The portfolio includes field apps that work offline and sync with an ERP, an invoicing app for micro-entrepreneurs, a streaming platform for TV and phones and an app with live GPS tracking.
+Android and iOS apps in Flutter, from a single code base. The portfolio includes field apps that work offline and sync with an ERP and an app with live GPS tracking.
 
 ### Do you also build websites and online stores?
 

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://gabriieelreeis.github.io/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/" />
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/" />
@@ -18,15 +18,39 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/" />
   </url>
   <url>
+    <loc>https://gabriieelreeis.github.io/trabalhos/planejador-home-office</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/planejador-home-office" />
+  </url>
+  <url>
+    <loc>https://gabriieelreeis.github.io/en/trabalhos/planejador-home-office</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/planejador-home-office" />
+  </url>
+  <url>
+    <loc>https://gabriieelreeis.github.io/es/trabalhos/planejador-home-office</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/planejador-home-office" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/planejador-home-office" />
+  </url>
+  <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/diario-de-obra</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/diario-de-obra" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/diario-de-obra" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/diario-de-obra" />
@@ -34,7 +58,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/diario-de-obra</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/diario-de-obra" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/diario-de-obra" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/diario-de-obra" />
@@ -42,7 +66,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/diario-de-obra</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/diario-de-obra" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/diario-de-obra" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/diario-de-obra" />
@@ -50,7 +74,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/beneficiamento</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/beneficiamento" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/beneficiamento" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/beneficiamento" />
@@ -58,7 +82,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/beneficiamento</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/beneficiamento" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/beneficiamento" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/beneficiamento" />
@@ -66,63 +90,15 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/beneficiamento</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/beneficiamento" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/beneficiamento" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/beneficiamento" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/beneficiamento" />
   </url>
   <url>
-    <loc>https://gabriieelreeis.github.io/trabalhos/mei-facil</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/mei-facil" />
-  </url>
-  <url>
-    <loc>https://gabriieelreeis.github.io/en/trabalhos/mei-facil</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/mei-facil" />
-  </url>
-  <url>
-    <loc>https://gabriieelreeis.github.io/es/trabalhos/mei-facil</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/mei-facil" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/mei-facil" />
-  </url>
-  <url>
-    <loc>https://gabriieelreeis.github.io/trabalhos/streaming-tv</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/streaming-tv" />
-  </url>
-  <url>
-    <loc>https://gabriieelreeis.github.io/en/trabalhos/streaming-tv</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/streaming-tv" />
-  </url>
-  <url>
-    <loc>https://gabriieelreeis.github.io/es/trabalhos/streaming-tv</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/streaming-tv" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabriieelreeis.github.io/trabalhos/streaming-tv" />
-  </url>
-  <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/yt-essentials</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/yt-essentials" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/yt-essentials" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/yt-essentials" />
@@ -130,7 +106,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/yt-essentials</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/yt-essentials" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/yt-essentials" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/yt-essentials" />
@@ -138,7 +114,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/yt-essentials</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/yt-essentials" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/yt-essentials" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/yt-essentials" />
@@ -146,7 +122,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/simulador-de-emprestimo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/simulador-de-emprestimo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/simulador-de-emprestimo" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/simulador-de-emprestimo" />
@@ -154,7 +130,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/simulador-de-emprestimo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/simulador-de-emprestimo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/simulador-de-emprestimo" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/simulador-de-emprestimo" />
@@ -162,7 +138,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/simulador-de-emprestimo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/simulador-de-emprestimo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/simulador-de-emprestimo" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/simulador-de-emprestimo" />
@@ -170,7 +146,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/hora-do-lixo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/hora-do-lixo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/hora-do-lixo" />
@@ -178,7 +154,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/hora-do-lixo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/hora-do-lixo" />
@@ -186,7 +162,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/hora-do-lixo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/hora-do-lixo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/hora-do-lixo" />
@@ -194,7 +170,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/app-beba</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/app-beba" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/app-beba" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/app-beba" />
@@ -202,7 +178,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/app-beba</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/app-beba" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/app-beba" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/app-beba" />
@@ -210,7 +186,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/app-beba</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/app-beba" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/app-beba" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/app-beba" />
@@ -218,7 +194,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/star-wars</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/star-wars" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/star-wars" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/star-wars" />
@@ -226,7 +202,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/star-wars</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/star-wars" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/star-wars" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/star-wars" />
@@ -234,7 +210,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/star-wars</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/star-wars" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/star-wars" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/star-wars" />
@@ -242,7 +218,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/estiva</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/estiva" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/estiva" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/estiva" />
@@ -250,7 +226,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/estiva</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/estiva" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/estiva" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/estiva" />
@@ -258,7 +234,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/estiva</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/estiva" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/estiva" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/estiva" />
@@ -266,7 +242,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/wow-agencia</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/wow-agencia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/wow-agencia" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/wow-agencia" />
@@ -274,7 +250,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/wow-agencia</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/wow-agencia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/wow-agencia" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/wow-agencia" />
@@ -282,7 +258,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/wow-agencia</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/wow-agencia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/wow-agencia" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/wow-agencia" />
@@ -290,7 +266,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/trabalhos/emporio-da-pizza</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/emporio-da-pizza" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/emporio-da-pizza" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/emporio-da-pizza" />
@@ -298,7 +274,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/en/trabalhos/emporio-da-pizza</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/emporio-da-pizza" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/emporio-da-pizza" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/emporio-da-pizza" />
@@ -306,7 +282,7 @@
   </url>
   <url>
     <loc>https://gabriieelreeis.github.io/es/trabalhos/emporio-da-pizza</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gabriieelreeis.github.io/trabalhos/emporio-da-pizza" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gabriieelreeis.github.io/en/trabalhos/emporio-da-pizza" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabriieelreeis.github.io/es/trabalhos/emporio-da-pizza" />
