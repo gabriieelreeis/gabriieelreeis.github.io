@@ -1,6 +1,6 @@
 :HL["/previa-rc-futuro/_next/static/chunks/42nkwb6wqym2m.css","style"]
-:HL["/previa-rc-futuro/_next/static/chunks/1vn88dqkhv0_6.css","style"]
+:HL["/previa-rc-futuro/_next/static/chunks/3s0q5-qw36uzv.css","style"]
 :HL["/previa-rc-futuro/_next/static/chunks/3h6kyab33etsu.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Aa7rU9ZDHRgDO4i43v3fl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"RnZ6IEUH_4Whd80KBwbUN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
