@@ -6,7 +6,7 @@ Portfolio in Portuguese (https://gabriieelreeis.github.io/), English (https://ga
 
 ## Projects
 
-- [3D Home Office Planner](https://gabriieelreeis.github.io/en/trabalhos/planejador-home-office): A prototype of a tool for anyone setting up a home office who wants to know, before buying, whether the furniture will fit.
+- [Cabe?](https://gabriieelreeis.github.io/en/trabalhos/cabe): An app for anyone setting up a home office who wants to know, before buying, whether the furniture fits. It shows the room in 3D, measures with an on-screen tape measure and warns when something blocks the door. Coming soon to Google Play and the App Store.
 - [Diário de Obra](https://gabriieelreeis.github.io/en/trabalhos/diario-de-obra): A phone app that replaces the paper Daily Construction Report (RDO). The crew records what happened that day on site, collects signatures on the screen and generates the report as a PDF.
 - [Beneficiamento](https://gabriieelreeis.github.io/en/trabalhos/beneficiamento): An app to record agro-industrial processing: turning raw material into finished product, such as sorting and packing fresh produce or deboning meat.
 - [YT Essentials](https://gabriieelreeis.github.io/en/trabalhos/yt-essentials): A Chrome extension that saves what you have already watched, sets the resolution, turns on captions, reduces the delay of live streams and skips videos you have already seen.
@@ -14,9 +14,7 @@ Portfolio in Portuguese (https://gabriieelreeis.github.io/), English (https://ga
 - [Hora do Lixo](https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo): My first real Flutter project: an app that tells residents when the garbage truck is arriving, on each neighborhood's collection days.
 - [App Beba!](https://gabriieelreeis.github.io/en/trabalhos/app-beba): An app to manage sales inside events: the audience pays through the app and each vendor controls their own stock.
 - [Star Wars App](https://gabriieelreeis.github.io/en/trabalhos/star-wars): A Flutter app that consumes the public Star Wars API and lists characters and films, with favorites saved on the device and a profile with a customizable avatar.
-- [Estiva](https://gabriieelreeis.github.io/en/trabalhos/estiva): I created the brand identity proposal for a future residential condominium: logo, colors, typeface, branded pieces and an app concept for residents.
-- [WOW Agência Criativa](https://gabriieelreeis.github.io/en/trabalhos/wow-agencia): I designed and built the new website of WOW Agência Criativa, with a takeoff theme, for desktop and phone.
-- [Empório da Pizza](https://gabriieelreeis.github.io/en/trabalhos/emporio-da-pizza): I created the new social media identity for the pizza shop Empório da Pizza, at WOW Agência Criativa.
+- [WOW Agência Criativa](https://gabriieelreeis.github.io/en/trabalhos/wow-agencia): I built the new website of WOW Agência Criativa, with a takeoff theme, for desktop and phone.
 
 ## Questions
 
