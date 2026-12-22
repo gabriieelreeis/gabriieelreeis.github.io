@@ -4,8 +4,8 @@
 :HL["/previa-ermis/assets/fonts/exo-2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/previa-ermis/_next/static/chunks/22aal_sxg404q.css","style"]
 :HL["/previa-ermis/assets/img/business-commerce.webp","image",{"imageSrcSet":"/previa-ermis/assets/img/business-commerce-small.webp 800w, /previa-ermis/assets/img/business-commerce.webp 1600w","imageSizes":"(max-width: 899px) 92vw, 570px","fetchPriority":"high"}]
-:HL["/previa-ermis/assets/img/business-clinic.webp","image",{"imageSrcSet":"/previa-ermis/assets/img/business-clinic-small.webp 800w, /previa-ermis/assets/img/business-clinic.webp 1280w","imageSizes":"(max-width: 899px) 92vw, 570px","fetchPriority":"high"}]
+:HL["/previa-ermis/assets/img/business-health.webp","image",{"imageSrcSet":"/previa-ermis/assets/img/business-health-small.webp 800w, /previa-ermis/assets/img/business-health.webp 1280w","imageSizes":"(max-width: 899px) 92vw, 570px","fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"path","t":"c","k":"para","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"(public)","h":262208,"c":"$Q2"}]]
-0:{"b":"Pl5Q1GO1YQ8SZyfwP_AnX","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"iq5-JFWYI2952QZmRz4Yo","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
