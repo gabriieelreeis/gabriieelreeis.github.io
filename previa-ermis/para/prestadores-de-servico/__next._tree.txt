@@ -1,10 +1,10 @@
-:HL["/previa-ermis/_next/static/chunks/3xzlqo6m05nbi.css","style"]
-:HL["/previa-ermis/_next/static/chunks/3cm0jg7zt04qy.css","style"]
+:HL["/previa-ermis/_next/static/chunks/0bnx160wesklm.css","style"]
+:HL["/previa-ermis/_next/static/chunks/25zmigaqppiz3.css","style"]
 :HL["/previa-ermis/_next/static/chunks/05icbyt2mqaex.css","style"]
 :HL["/previa-ermis/assets/fonts/exo-2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/previa-ermis/_next/static/chunks/22aal_sxg404q.css","style"]
-:HL["/previa-ermis/assets/img/business-workshop.webp","image",{"imageSrcSet":"/previa-ermis/assets/img/business-workshop-small.webp 640w, /previa-ermis/assets/img/business-workshop.webp 1280w","imageSizes":"(max-width: 899px) 92vw, 560px","fetchPriority":"high"}]
+:HL["/previa-ermis/assets/img/business-workshop.webp","image",{"imageSrcSet":"/previa-ermis/assets/img/business-workshop-small.webp 800w, /previa-ermis/assets/img/business-workshop.webp 1280w","imageSizes":"(max-width: 899px) 92vw, 560px","fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"path","t":"c","k":"para/prestadores-de-servico","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"(public)","h":262208,"c":"$Q2"}]]
-0:{"b":"x6xPkj06Sajl5Pc1uNF3t","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"Pl5Q1GO1YQ8SZyfwP_AnX","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
