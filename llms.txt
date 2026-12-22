@@ -11,10 +11,8 @@ Portfolio in Portuguese (https://gabriieelreeis.github.io/), English (https://ga
 - [3D theatre portfolio](https://gabriieelreeis.github.io/en/trabalhos/portfolio-teatral): A concept project with a fictional artist: the website of Helena V., theatre actress, director and technician. The home page is a 3D stage seen from three places, opens with a curtain and works on phones.
 - [Beneficiamento](https://gabriieelreeis.github.io/en/trabalhos/beneficiamento): An app to record agro-industrial processing: turning raw material into finished product, such as sorting and packing fresh produce or deboning meat.
 - [YT Essentials](https://gabriieelreeis.github.io/en/trabalhos/yt-essentials): A Chrome extension that saves what you have already watched, sets the resolution, turns on captions, reduces the delay of live streams and skips videos you have already seen.
-- [Loan Simulator](https://gabriieelreeis.github.io/en/trabalhos/simulador-de-emprestimo): A Flutter app that simulates a personal loan and shows each institution's options side by side.
 - [Hora do Lixo](https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo): My first real Flutter project: an app that tells residents when the garbage truck is arriving, on each neighborhood's collection days.
 - [App Beba!](https://gabriieelreeis.github.io/en/trabalhos/app-beba): An app to manage sales inside events: the audience pays through the app and each vendor controls their own stock.
-- [Star Wars App](https://gabriieelreeis.github.io/en/trabalhos/star-wars): A Flutter app that consumes the public Star Wars API and lists characters and films, with favorites saved on the device and a profile with a customizable avatar.
 - [WOW Agência Criativa](https://gabriieelreeis.github.io/en/trabalhos/wow-agencia): I built the new website of WOW Agência Criativa, with a takeoff theme, for desktop and phone.
 
 ## Questions
