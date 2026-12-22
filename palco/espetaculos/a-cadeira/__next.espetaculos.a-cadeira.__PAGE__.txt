@@ -1,0 +1,68 @@
+1:"$Sreact.fragment"
+3:"/palco/_next/static/chunks/1z4owc2adncfi.js"
+4:I[55667,["$3"],"default"]
+5:I[39756,["$3"],"default"]
+6:I[37457,["$3"],"default"]
+7:I[25686,["$3"],"default"]
+8:I[76567,["$3"],"default"]
+9:I[32612,["$3"],"default"]
+12:"/palco/_next/static/chunks/2zkanu2q1kjah.js"
+13:I[68144,["$3","$12"],"default"]
+23:"ViewportBoundary"
+24:I[97367,["$3"],"$23"]
+25:"MetadataBoundary"
+26:I[97367,["$3"],"$25"]
+27:"$Sreact.suspense"
+28:I[27201,["$3"],"IconMark"]
+:HL["/palco/_next/static/chunks/1t90e8al2ohqx.css","style"]
+:HL["/palco/_next/static/chunks/0wm14o18mrb_l.css","style"]
+2:T56a,(function(){try{
+var d=document,r=d.documentElement,s=sessionStorage,t=performance.now();
+if(location.pathname!=="/palco/"||location.hash||(s.getItem('portfolio-teatral:curtain')&&!/[?&]cortina=1\b/.test(location.search)))return;
+s.setItem('portfolio-teatral:curtain','seen');r.dataset.curtain='closed';
+var l=d.createElement('link');l.rel='preload';l.as='image';l.fetchPriority='high';
+l.href=matchMedia('(max-aspect-ratio:1/1)').matches?"/palco/_next/static/media/closed-portrait.2d-xb8oqlgdfe.webp":"/palco/_next/static/media/closed-landscape.2z40q-avvlnvm.webp";d.head.appendChild(l);
+var hurry=['pointerdown','wheel','touchmove','keydown','scroll'];
+function open(){if(r.dataset.curtain!=='closed')return;
+hurry.forEach(function(n){removeEventListener(n,ask,true)});
+r.dataset.curtain='opening';d.dispatchEvent(new Event('curtain:opening'));
+setTimeout(function(){r.dataset.curtain='done';d.dispatchEvent(new Event('curtain:done'))},1850)}
+function ask(e){if(e.type==='keydown'){if(['Escape','Enter',' ','ArrowDown','PageDown','End'].indexOf(e.key)<0)return;
+if(e.key===' ')e.preventDefault()}open()}
+hurry.forEach(function(n){addEventListener(n,ask,{capture:true,passive:false})});
+d.addEventListener('curtain:ready',function(){setTimeout(open,Math.max(0,1200-(performance.now()-t)))});
+requestAnimationFrame(function(){t=performance.now();setTimeout(open,3500)});
+}catch(e){}})()b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"data-role":"actress","children":[["$","div",null,{"children":[["$","$L13",null,{}],["$","div",null,{"className":"CZHm_q_sheet","data-paper":"paper","children":[["$","div",null,{"className":"CZHm_q_programme","children":[["$","section",null,{"aria-labelledby":"ficha","children":[["$","h2",null,{"id":"ficha","children":"Ficha técnica"}],["$","dl",null,{"className":"CZHm_q_credits","children":[["$","div","Texto",{"data-hers":false,"children":["$L14","$L15"]}],"$L16","$L17","$L18","$L19","$L1a"]}]]}],"$L1b"]}],"$L1c"]}]]}],"$L1d","$L1e"]}],["$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$b"}}]]
+f:[["children",{"s":"a-cadeira","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"espetaculos","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/palco/_next/static/chunks/1t90e8al2ohqx.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/palco/_next/static/chunks/0wm14o18mrb_l.css","precedence":"next"}],["$","script","script-0",{"src":"/palco/_next/static/chunks/1z4owc2adncfi.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"h5mk3q_variable dqaDrq_variable VW6q9a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{}]]}]]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#120d14"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"A cadeira | Helena V."}],["$","meta","1",{"name":"description","content":"Página de exemplo de um espetáculo no portfólio de Helena V.."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/palco/icon.svg?icon.24nivrli1i6mn.svg","sizes":"any","type":"image/svg+xml"}],["$","$L28","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@29","v":null,"s":"$b"}},"u":"$@2a","b":"GqqYrRqKPaIZK3vOC_pYG"}
+2b:I[44069,["$3","$12"],"default"]
+2c:I[96512,["$3","$12"],"default"]
+2d:I[97367,["$3"],"OutletBoundary"]
+:HL["/palco/_next/static/chunks/2m6tg8-xnd9j6.css","style"]
+14:["$","dt",null,{"children":"Texto"}]
+15:["$","dd",null,{"children":"Nome"}]
+16:["$","div","Direção",{"data-hers":false,"children":[["$","dt",null,{"children":"Direção"}],["$","dd",null,{"children":"Nome"}]]}]
+17:["$","div","Atriz",{"data-hers":true,"children":[["$","dt",null,{"children":"Atriz"}],["$","dd",null,{"children":"Helena V."}]]}]
+18:["$","div","Iluminação",{"data-hers":false,"children":[["$","dt",null,{"children":"Iluminação"}],["$","dd",null,{"children":"Nome"}]]}]
+19:["$","div","Cenário e figurino",{"data-hers":false,"children":[["$","dt",null,{"children":"Cenário e figurino"}],["$","dd",null,{"children":"Nome"}]]}]
+1a:["$","div","Produção",{"data-hers":false,"children":[["$","dt",null,{"children":"Produção"}],["$","dd",null,{"children":"Nome"}]]}]
+1b:["$","section",null,{"aria-labelledby":"sobre","className":"CZHm_q_about","children":[["$","h2",null,{"id":"sobre","children":"Sobre o espetáculo"}],[["$","p","Aqui entra o texto curto do espetáculo: do que ele trata, onde esteve em cartaz e o que Helena fez nele.",{"children":"Aqui entra o texto curto do espetáculo: do que ele trata, onde esteve em cartaz e o que Helena fez nele."}],["$","p","Duas ou três frases bastam. Quem contrata quer saber o papel, o processo e o resultado.",{"children":"Duas ou três frases bastam. Quem contrata quer saber o papel, o processo e o resultado."}]]]}]
+1c:["$","section",null,{"aria-labelledby":"fotos","children":[["$","h2",null,{"id":"fotos","children":"Fotos"}],["$","div",null,{"className":"CZHm_q_gallery","children":[["$","figure","above",{"children":[["$","div",null,{"className":"CZHm_q_photo","children":["$","img",null,{"src":"/palco/stills/a-cadeira-photo-above.webp","width":1200,"height":1200,"alt":"","loading":"lazy","decoding":"async"}]}],["$","figcaption",null,{"children":"Cena aberta"}]]}],["$","figure","close",{"children":[["$","div",null,{"className":"CZHm_q_photo","children":["$","img",null,{"src":"/palco/stills/a-cadeira-photo-close.webp","width":1200,"height":1200,"alt":"","loading":"lazy","decoding":"async"}]}],["$","figcaption",null,{"children":"Retrato em cena"}]]}],["$","figure","side",{"children":[["$","div",null,{"className":"CZHm_q_photo","children":["$","img",null,{"src":"/palco/stills/a-cadeira-photo-side.webp","width":1200,"height":1200,"alt":"","loading":"lazy","decoding":"async"}]}],["$","figcaption",null,{"children":"Detalhe"}]]}],["$","figure","lamp",{"children":[["$","div",null,{"className":"CZHm_q_photo","children":["$","img",null,{"src":"/palco/stills/a-cadeira-photo-lamp.webp","width":1200,"height":1200,"alt":"","loading":"lazy","decoding":"async"}]}],["$","figcaption",null,{"children":"Luz ou bastidor"}]]}]]}]]}]
+1d:["$","$L2b",null,{}]
+1e:["$","$L2c",null,{}]
+1f:["$","link","0",{"rel":"stylesheet","href":"/palco/_next/static/chunks/2m6tg8-xnd9j6.css","precedence":"next"}]
+20:["$","script","script-0",{"src":"/palco/_next/static/chunks/2zkanu2q1kjah.js","async":true}]
+21:["$","$L2d",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+b:300
+2e:null
+2a:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+29:"$undefined"
+22:"$undefined"

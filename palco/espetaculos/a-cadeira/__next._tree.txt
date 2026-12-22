@@ -1,0 +1,11 @@
+:HL["/palco/_next/static/chunks/1t90e8al2ohqx.css","style"]
+:HL["/palco/_next/static/chunks/0wm14o18mrb_l.css","style"]
+:HL["/palco/_next/static/media/0ef0042026af37d3-s.p.1xt3x57tcdmbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/palco/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/palco/_next/static/media/6966fb49052e79a7-s.p.1wh0qzzwls4_i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/palco/_next/static/media/b321c3467f72ab6d.p.2mx8o19a7jz1u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/palco/_next/static/chunks/2m6tg8-xnd9j6.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"a-cadeira","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"espetaculos","h":96,"c":"$Q2"}]]
+0:{"b":"GqqYrRqKPaIZK3vOC_pYG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

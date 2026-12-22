@@ -1,0 +1,51 @@
+1:"$Sreact.fragment"
+3:"/palco/_next/static/chunks/1z4owc2adncfi.js"
+4:I[55667,["$3"],"default"]
+5:I[39756,["$3"],"default"]
+6:I[37457,["$3"],"default"]
+7:I[25686,["$3"],"default"]
+8:I[76567,["$3"],"default"]
+9:I[32612,["$3"],"default"]
+b:"/palco/_next/static/chunks/0m8h0r60pnf3o.js"
+c:"/palco/_next/static/chunks/3aq2xydn-dlyo.js"
+d:I[56568,["$3","$b","$c"],"default"]
+e:I[28534,["$3","$b","$c"],"default"]
+f:I[96380,["$3","$b","$c"],"default"]
+10:I[43347,["$3","$b","$c"],"default"]
+11:I[14735,["$3","$b","$c"],"default"]
+12:I[19167,["$3","$b","$c"],"default"]
+13:I[97367,["$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3"],"$16"]
+19:"MetadataBoundary"
+1a:I[97367,["$3"],"$19"]
+1c:I[68027,["$3"],"default",1]
+:HL["/palco/_next/static/chunks/1t90e8al2ohqx.css","style"]
+:HL["/palco/_next/static/chunks/0wm14o18mrb_l.css","style"]
+:HL["/palco/_next/static/media/0ef0042026af37d3-s.p.1xt3x57tcdmbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/palco/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/palco/_next/static/media/6966fb49052e79a7-s.p.1wh0qzzwls4_i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/palco/_next/static/media/b321c3467f72ab6d.p.2mx8o19a7jz1u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:T56a,(function(){try{
+var d=document,r=d.documentElement,s=sessionStorage,t=performance.now();
+if(location.pathname!=="/palco/"||location.hash||(s.getItem('portfolio-teatral:curtain')&&!/[?&]cortina=1\b/.test(location.search)))return;
+s.setItem('portfolio-teatral:curtain','seen');r.dataset.curtain='closed';
+var l=d.createElement('link');l.rel='preload';l.as='image';l.fetchPriority='high';
+l.href=matchMedia('(max-aspect-ratio:1/1)').matches?"/palco/_next/static/media/closed-portrait.2d-xb8oqlgdfe.webp":"/palco/_next/static/media/closed-landscape.2z40q-avvlnvm.webp";d.head.appendChild(l);
+var hurry=['pointerdown','wheel','touchmove','keydown','scroll'];
+function open(){if(r.dataset.curtain!=='closed')return;
+hurry.forEach(function(n){removeEventListener(n,ask,true)});
+r.dataset.curtain='opening';d.dispatchEvent(new Event('curtain:opening'));
+setTimeout(function(){r.dataset.curtain='done';d.dispatchEvent(new Event('curtain:done'))},1850)}
+function ask(e){if(e.type==='keydown'){if(['Escape','Enter',' ','ArrowDown','PageDown','End'].indexOf(e.key)<0)return;
+if(e.key===' ')e.preventDefault()}open()}
+hurry.forEach(function(n){addEventListener(n,ask,{capture:true,passive:false})});
+d.addEventListener('curtain:ready',function(){setTimeout(open,Math.max(0,1200-(performance.now()-t)))});
+requestAnimationFrame(function(){t=performance.now();setTimeout(open,3500)});
+}catch(e){}})()a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$Ld",null,{}],["$","main",null,{"children":[["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}]]}]],[["$","script","script-0",{"src":"/palco/_next/static/chunks/0m8h0r60pnf3o.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/palco/_next/static/chunks/3aq2xydn-dlyo.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/palco/_next/static/chunks/1t90e8al2ohqx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/palco/_next/static/chunks/0wm14o18mrb_l.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/palco/_next/static/chunks/1z4owc2adncfi.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","className":"h5mk3q_variable dqaDrq_variable VW6q9a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[["$","link","0",{"rel":"stylesheet","href":"/palco/_next/static/chunks/1t90e8al2ohqx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/palco/_next/static/chunks/0wm14o18mrb_l.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"GqqYrRqKPaIZK3vOC_pYG"}
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#120d14"}]]
+1d:I[27201,["$3"],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"Helena V. | Atriz, diretora e técnica de teatro"}],["$","meta","1",{"name":"description","content":"Portfólio de Helena V., atriz, diretora e técnica de teatro. Trabalhos, trajetória e contato para novos projetos."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/palco/icon.svg?icon.24nivrli1i6mn.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","4",{}]]

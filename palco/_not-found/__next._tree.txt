@@ -1,0 +1,5 @@
+:HL["/palco/_next/static/chunks/1t90e8al2ohqx.css","style"]
+:HL["/palco/_next/static/chunks/0wm14o18mrb_l.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"GqqYrRqKPaIZK3vOC_pYG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
