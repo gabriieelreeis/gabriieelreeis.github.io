@@ -1,0 +1,1 @@
+.share{background:#a9c3cf;border-radius:6px;height:12px;display:block;position:relative;overflow:hidden}.share i{transform:translateX(calc(var(--to) * 100% - 100%));transition:transform .26s var(--ease-out);position:absolute;inset:0}.share .taxes{background:#4a93ad}.share .kept{background:var(--orange)}@media (min-width:900px){.share{border-radius:8px;height:16px}}
