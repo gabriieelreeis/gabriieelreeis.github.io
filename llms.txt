@@ -6,12 +6,12 @@ Portfolio in Portuguese (https://gabriieelreeis.github.io/), English (https://ga
 
 ## Projects
 
+- [3D theatre portfolio](https://gabriieelreeis.github.io/en/trabalhos/portfolio-teatral): A concept project with a fictional artist: the website of Helena V., theatre actress, director and technician. The home page is a 3D stage seen from three places, opens with a curtain and works on phones.
+- [RC Futuro Ar](https://gabriieelreeis.github.io/en/trabalhos/rc-futuro-ar): Website of RC Futuro Ar, a company that builds PPR compressed air networks in Rio de Janeiro, with 3D scenes that follow the scroll, a page for each service, a catalog by category and photos of installations.
+- [Ermis Contábil](https://gabriieelreeis.github.io/en/trabalhos/ermis-contabil): Website of Ermis, an accounting firm in Conselheiro Lafaiete, Brazil: a 3D opening, a page for each service and type of business, guides and a calculator for health professionals.
 - [Cabe?](https://gabriieelreeis.github.io/en/trabalhos/cabe): An app for anyone setting up a home office who wants to know, before buying, whether the furniture fits. It shows the room in 3D, measures with an on-screen tape measure and warns when something blocks the door. Coming soon to Google Play and the App Store.
 - [Diário de Obra](https://gabriieelreeis.github.io/en/trabalhos/diario-de-obra): A phone app that replaces the paper Daily Construction Report (RDO). The crew records what happened that day on site, collects signatures on the screen and generates the report as a PDF.
-- [Ermis Contábil](https://gabriieelreeis.github.io/en/trabalhos/ermis-contabil): Website of Ermis, an accounting firm in Conselheiro Lafaiete, Brazil: a 3D opening, a page for each service and type of business, guides and a calculator for health professionals.
-- [3D theatre portfolio](https://gabriieelreeis.github.io/en/trabalhos/portfolio-teatral): A concept project with a fictional artist: the website of Helena V., theatre actress, director and technician. The home page is a 3D stage seen from three places, opens with a curtain and works on phones.
 - [Beneficiamento](https://gabriieelreeis.github.io/en/trabalhos/beneficiamento): An app to record agro-industrial processing: turning raw material into finished product, such as sorting and packing fresh produce or deboning meat.
-- [YT Essentials](https://gabriieelreeis.github.io/en/trabalhos/yt-essentials): A Chrome extension that saves what you have already watched, sets the resolution, turns on captions, reduces the delay of live streams and skips videos you have already seen.
 - [Hora do Lixo](https://gabriieelreeis.github.io/en/trabalhos/hora-do-lixo): My first real Flutter project: an app that tells residents when the garbage truck is arriving, on each neighborhood's collection days.
 - [App Beba!](https://gabriieelreeis.github.io/en/trabalhos/app-beba): An app to manage sales inside events: the audience pays through the app and each vendor controls their own stock.
 - [WOW Agência Criativa](https://gabriieelreeis.github.io/en/trabalhos/wow-agencia): I built the new website of WOW Agência Criativa, with a takeoff theme, for desktop and phone.
